@@ -18,6 +18,12 @@
     text-align: left;
   }
 
+  /* Bullet hangs outside the text, so wrapped lines line up with the text */
+  .bio-bullets ul {
+    list-style-position: outside;
+    padding-left: 1.5em;
+  }
+
   /* Add circular profile image styling */
   .header .u-max-full-width {
     border-radius: 50%;
